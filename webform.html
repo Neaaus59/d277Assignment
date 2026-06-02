@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <title>Survey Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1><strong>Survey Form</strong></h1>
+        <p>Please fill out this short survey form to provide feedback about our webpage.</p>
+    </header>
+    <hr>
+    <main>
+    <nav>
+    <h2>Please click the below to return to the main city pages</h2>
+        <link rel="stylesheet" href="style.css">
+        <table>
+            <tr>
+                <th><a href="kentucky.html" target="_blank">Kentucky</a></th>
+                <th><a href="frankfort.html" target="_blank">Frankfort</a></th>
+                <th><a href="owensboro.html" target="_blank">Owensboro</a></th>
+                <th><a href="louisville.html" target="_blank">Louisville</a></th>
+            </tr>
+            <tr>
+                <td><img src="Images/Kentucky.jpg" alt="Kentucky" width="500" height="300"></td>
+                <!-- url: https://www.worldatlas.com/maps/united-states/kentucky-->
+                <td><img src="Images/Frankfort.jpg" alt="Frankfort" width="500" height="300"></td>
+                <!-- url https://www.kentuckytourism.com/explore/frankfort-franklin-county-tourist-convention-commission-27 -->
+                <td><img src="Images/Owensboro.jpg" alt="Owensboro" width="500" height="300"></td>
+                <!-- url: https://www.kentuckytourism.com/explore/owensboro-4194-->
+                <td><img src="Images/Louisville.jpg" alt="Louisville" width="500" height="300"></td>
+                <!-- url: https://www.tpl.org/city/louisville-jefferson-county-kentucky-->  
+            </tr>
+             <tr>
+                <td><a href="https://www.kentucky.gov/Pages/home.aspx" target="_blank">Kentucky's Government Page</a></td>
+                <td><a href="https://www.frankfort.ky.gov" target="_blank">Frankfort's Local Government Page</a></td>
+                <td><a href="https://www.owensboro.org" target="_blank">Owensboro's Local Government Page</a></td>
+                <td><a href="https://louisvilleky.gov" target="_blank">Louisville's Local Government Page</a></td>
+            </tr>
+        </table>
+    </nav>
+        <section id="infosection">
+            <section id="surveyform">
+            <form action="#" method="post">
+                <label for="first name">First Name:</label>
+                <input type="text" id="first name" name="first name" required><br><br>
+
+            <label for="last name">Last Name:</label>
+            <input type="text" id="last name" name="last name" required><br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required><br><br>
+            
+            <label for="confirmEmail">Confirm Email:</label>
+            <input type="email" id="confirmEmail" name="confirmEmail" required><br><br>
+
+            <label for="feedback">Please write your questions/comments below</label><br>
+            <textarea id="feedback" name="feedback" rows="4" cols="50" required></textarea><br><br>
+            
+            <input type="submit" value="Submit">
+            </form>
+            <script>
+                document.querySelector('form').addEventListener('submit', function(event) {
+                    var email = document.getElementById('email').value;
+                    var confirmEmail = document.getElementById('confirmEmail').value;
+                
+                    if (email !== confirmEmail) {
+                        event.preventDefault(); // Prevent form submission
+                        alert('Email addresses do not match. Please try again.');
+                    }
+                }); 
+            </script>
+            <!-- I used stackoverflow and the code studio assistant for writing the javascript. I couldn't figure it out from the reading material - https://stackoverflow.com/questions/71923751/ -->
+            </section>
+        </section>
+        <aside id="floataside">
+        <h2><strong>Thank you!</strong></h2>
+        <ol>
+            <li>We appreciate your feedback and will respond to your email as soon as possible.</li>
+            <li>Our team is dedicated to providing accurate and up-to-date information about the state of Kentucky and its cities.</li>
+            <li>Your input helps us improve our website and better serve our visitors.</li>
+        </ol>
+    </aside>
+    </main>
+    <hr>
+    <footer>
+        <p> Please click the above picture links to return to the main state/city pages. Thank you. </p>
+    </footer> 
+</body>
+</html>    
